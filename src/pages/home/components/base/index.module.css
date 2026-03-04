@@ -1,0 +1,58 @@
+.container {
+  padding: 24px 24px 80px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.topBanner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+  padding: 35px 0px;
+  margin-bottom: 24px;
+  flex: 1;
+}
+
+.topHeading {
+  margin-bottom: 16px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.topAmount {
+  font-size: 26px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.recentContainer {
+  flex: 10;
+  overflow-y: hidden;
+  padding-bottom: 48px;
+  align-items: flex-start;
+}
+
+.recentText {
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #393939;
+}
+
+.scrollContainer {
+  overflow-y: scroll;
+  height: 100%;
+}
+
+.addLink {
+  text-decoration: none;
+  display: flex;
+}
+
+.addBtn {
+  flex: 1;
+  display: flex;
+  margin-top: 20px;
+}

@@ -1,0 +1,97 @@
+.container {
+  padding: 24px 24px 60px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.titleContainer {
+  margin: 0px 0px 20px;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 18px;
+  color: #393939;
+}
+
+.search {
+  margin: 0px 0px 16px;
+}
+
+.searchContainer {
+  width: 100%;
+  height: 36px;
+  border: 1px solid #ebecf0;
+  border-radius: 42px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0px 16px;
+}
+
+.searchIcon {
+  margin-right: 14px;
+}
+
+.filter {
+  margin-bottom: 16px;
+  justify-content: space-between;
+  display: flex;
+  flex-direction: row;
+}
+
+.filterContainer {
+  max-width: 250px;
+  height: 40px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.cancelBtn {
+  font-size: 14px;
+}
+
+.scrollParent {
+  display: flex;
+  overflow-y: hidden;
+  align-items: flex-start;
+}
+
+.scroll {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  overflow-y: scroll;
+  height: 100%;
+}
+
+.bottomBtnContainer {
+  background-color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 13px 0px;
+}
+
+.toggleAllBtn {
+  font-size: 14px;
+  height: 50px;
+}
+.downloadBtn {
+  height: 50px;
+  width: 164px;
+}
+
+.dialogContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 10px 16px 15px;
+  padding: 10px;
+}
+
+.dialogBtnSeparator {
+  margin: 0px 12px;
+}

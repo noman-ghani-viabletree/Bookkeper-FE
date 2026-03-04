@@ -1,0 +1,51 @@
+.container {
+  height: 100vh;
+  flex-direction: column;
+  background-color: #f4f6f9;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text {
+  font-weight: 700;
+  font-size: 24px;
+  color: #003a63;
+  text-align: center;
+}
+
+.otherText {
+  font-weight: 700;
+  font-size: 18px;
+  color: #393939;
+}
+
+.rootContainer {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 66px;
+}
+
+.otherTText {
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 32px;
+  width: 100%;
+  text-align: center;
+}
+
+.formGrid {
+  display: flex;
+  flex-direction: column;
+  margin: 26px 0px;
+  height: 100%;
+}
+
+.formGrid form {
+  display: flex;
+  flex: 1;
+  height: 100%;
+  flex-direction: column;
+  justify-content: space-between;
+}

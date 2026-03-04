@@ -1,0 +1,71 @@
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  flex: 1;
+  position: relative;
+  height: 100vh;
+  background-color: #f4f6f9;
+}
+
+.topBar {
+  padding: 16px;
+  color: white;
+  display: flex;
+  height: 65px;
+  align-items: center;
+}
+
+.topText {
+  margin-left: 20px;
+  font-weight: 500;
+  font-family: Inter;
+}
+
+.gistContainer {
+  position: absolute;
+  top: 62px;
+  padding: 0px 24px;
+  z-index: 10;
+  width: 100%;
+}
+
+.gistCard {
+  height: 90px;
+  width: 100%;
+  padding: 0px 24px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 14px rgba(104, 104, 104, 0.13);
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.gistAmount {
+  font-weight: 700;
+  font-size: 32px;
+}
+
+.gistDate {
+  color: #a8a9ad;
+  font-size: 12px;
+}
+
+.detailContainer {
+  border-radius: 10px 10px 0px 0px;
+  position: absolute;
+  bottom: 0;
+  top: 82px;
+  padding: 95px 24px 0px;
+  width: 100%;
+  background-color: #f4f6f9;
+}
+
+.detailText {
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #57585a;
+}

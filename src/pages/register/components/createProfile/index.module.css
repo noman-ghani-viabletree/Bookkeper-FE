@@ -1,0 +1,24 @@
+form {
+  display: flex;
+  flex: 1;
+}
+
+.container {
+  flex: 1;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.create {
+  font-size: 20px;
+  font-weight: 700;
+  color: #393939;
+}
+
+.toaContainer {
+  font-size: 10px;
+  color: #666666;
+  margin-bottom: 27px;
+}

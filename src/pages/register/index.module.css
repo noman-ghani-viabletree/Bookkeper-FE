@@ -1,0 +1,11 @@
+.contianer {
+  height: 100vh;
+  padding: 0px;
+  flex-direction: column;
+}
+
+.text {
+  font-family: Inter;
+  font-size: 18px;
+  font-weight: 700;
+}

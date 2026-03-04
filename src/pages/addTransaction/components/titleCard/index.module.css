@@ -1,0 +1,10 @@
+.container {
+  width: 100%;
+  margin: 4px 0px;
+}
+
+.title {
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 18px;
+}

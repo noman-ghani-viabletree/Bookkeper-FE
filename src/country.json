@@ -1,0 +1,2756 @@
+[
+  {
+      "name": "Afghanistan",
+      "alpha2": "AF",
+      "alpha3": "AFG",
+      "default_locale": "ps_AF",
+      "countryCallingCodes": [
+          "+93"
+      ],
+      "currencies": [
+          "AFN"
+      ],
+      "emoji": "\ud83c\udde6\ud83c\uddeb"
+  },
+  {
+      "name": "Albania",
+      "alpha2": "AL",
+      "alpha3": "ALB",
+      "default_locale": "sq_AL",
+      "countryCallingCodes": [
+          "+355"
+      ],
+      "currencies": [
+          "ALL"
+      ],
+      "emoji": "\ud83c\udde6\ud83c\uddf1"
+  },
+  {
+      "name": "Algeria",
+      "alpha2": "DZ",
+      "alpha3": "DZA",
+      "default_locale": "ar_DZ",
+      "countryCallingCodes": [
+          "+213"
+      ],
+      "currencies": [
+          "DZD"
+      ],
+      "emoji": "\ud83c\udde9\ud83c\uddff"
+  },
+  {
+      "name": "American Samoa",
+      "alpha2": "AS",
+      "alpha3": "ASM",
+      "default_locale": "en_AS",
+      "countryCallingCodes": [
+          "+1 684"
+      ],
+      "currencies": [
+          "USD"
+      ],
+      "emoji": "\ud83c\udde6\ud83c\uddf8"
+  },
+  {
+      "name": "Andorra",
+      "alpha2": "AD",
+      "alpha3": "AND",
+      "default_locale": "ca",
+      "countryCallingCodes": [
+          "+376"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\udde6\ud83c\udde9"
+  },
+  {
+      "name": "Angola",
+      "alpha2": "AO",
+      "alpha3": "AGO",
+      "default_locale": "pt",
+      "countryCallingCodes": [
+          "+244"
+      ],
+      "currencies": [
+          "AOA"
+      ],
+      "emoji": "\ud83c\udde6\ud83c\uddf4"
+  },
+  {
+      "name": "Anguilla",
+      "alpha2": "AI",
+      "alpha3": "AIA",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+1 264"
+      ],
+      "currencies": [
+          "XCD"
+      ],
+      "emoji": "\ud83c\udde6\ud83c\uddee"
+  },
+  {
+      "name": "Argentina",
+      "alpha2": "AR",
+      "alpha3": "ARG",
+      "default_locale": "es_AR",
+      "countryCallingCodes": [
+          "+54"
+      ],
+      "currencies": [
+          "ARS"
+      ],
+      "emoji": "\ud83c\udde6\ud83c\uddf7"
+  },
+  {
+      "name": "Armenia",
+      "alpha2": "AM",
+      "alpha3": "ARM",
+      "default_locale": "hy_AM",
+      "countryCallingCodes": [
+          "+374"
+      ],
+      "currencies": [
+          "AMD"
+      ],
+      "emoji": "\ud83c\udde6\ud83c\uddf2"
+  },
+  {
+      "name": "Aruba",
+      "alpha2": "AW",
+      "alpha3": "ABW",
+      "default_locale": "nl",
+      "countryCallingCodes": [
+          "+297"
+      ],
+      "currencies": [
+          "AWG"
+      ],
+      "emoji": "\ud83c\udde6\ud83c\uddfc"
+  },
+  {
+      "name": "Australia",
+      "alpha2": "AU",
+      "alpha3": "AUS",
+      "default_locale": "en_AU",
+      "countryCallingCodes": [
+          "+61"
+      ],
+      "currencies": [
+          "AUD"
+      ],
+      "emoji": "\ud83c\udde6\ud83c\uddfa"
+  },
+  {
+      "name": "Austria",
+      "alpha2": "AT",
+      "alpha3": "AUT",
+      "default_locale": "de_AT",
+      "countryCallingCodes": [
+          "+43"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\udde6\ud83c\uddf9"
+  },
+  {
+      "name": "Azerbaijan",
+      "alpha2": "AZ",
+      "alpha3": "AZE",
+      "default_locale": "az_Cyrl_AZ",
+      "countryCallingCodes": [
+          "+994"
+      ],
+      "currencies": [
+          "AZN"
+      ],
+      "emoji": "\ud83c\udde6\ud83c\uddff"
+  },
+  {
+      "name": "Bahamas",
+      "alpha2": "BS",
+      "alpha3": "BHS",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+1 242"
+      ],
+      "currencies": [
+          "BSD"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\uddf8"
+  },
+  {
+      "name": "Bahrain",
+      "alpha2": "BH",
+      "alpha3": "BHR",
+      "default_locale": "ar_BH",
+      "countryCallingCodes": [
+          "+973"
+      ],
+      "currencies": [
+          "BHD"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\udded"
+  },
+  {
+      "name": "Bangladesh",
+      "alpha2": "BD",
+      "alpha3": "BGD",
+      "default_locale": "bn_BD",
+      "countryCallingCodes": [
+          "+880"
+      ],
+      "currencies": [
+          "BDT"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\udde9"
+  },
+  {
+      "name": "Barbados",
+      "alpha2": "BB",
+      "alpha3": "BRB",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+1 246"
+      ],
+      "currencies": [
+          "BBD"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\udde7"
+  },
+  {
+      "name": "Belarus",
+      "alpha2": "BY",
+      "alpha3": "BLR",
+      "default_locale": "be_BY",
+      "countryCallingCodes": [
+          "+375"
+      ],
+      "currencies": [
+          "BYR"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\uddfe"
+  },
+  {
+      "name": "Belgium",
+      "alpha2": "BE",
+      "alpha3": "BEL",
+      "default_locale": "nl_BE",
+      "countryCallingCodes": [
+          "+32"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\uddea"
+  },
+  {
+      "name": "Belize",
+      "alpha2": "BZ",
+      "alpha3": "BLZ",
+      "default_locale": "en_BZ",
+      "countryCallingCodes": [
+          "+501"
+      ],
+      "currencies": [
+          "BZD"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\uddff"
+  },
+  {
+      "name": "Benin",
+      "alpha2": "BJ",
+      "alpha3": "BEN",
+      "default_locale": "fr_BJ",
+      "countryCallingCodes": [
+          "+229"
+      ],
+      "currencies": [
+          "XOF"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\uddef"
+  },
+  {
+      "name": "Bermuda",
+      "alpha2": "BM",
+      "alpha3": "BMU",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+1 441"
+      ],
+      "currencies": [
+          "BMD"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\uddf2"
+  },
+  {
+      "name": "Bhutan",
+      "alpha2": "BT",
+      "alpha3": "BTN",
+      "default_locale": "dz",
+      "countryCallingCodes": [
+          "+975"
+      ],
+      "currencies": [
+          "INR",
+          "BTN"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\uddf9"
+  },
+  {
+      "name": "Botswana",
+      "alpha2": "BW",
+      "alpha3": "BWA",
+      "default_locale": "en_BW",
+      "countryCallingCodes": [
+          "+267"
+      ],
+      "currencies": [
+          "BWP"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\uddfc"
+  },
+  {
+      "name": "Brazil",
+      "alpha2": "BR",
+      "alpha3": "BRA",
+      "default_locale": "pt_BR",
+      "countryCallingCodes": [
+          "+55"
+      ],
+      "currencies": [
+          "BRL"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\uddf7"
+  },
+  {
+      "name": "British Indian Ocean Territory",
+      "alpha2": "IO",
+      "alpha3": "IOT",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+246"
+      ],
+      "currencies": [
+          "USD"
+      ],
+      "emoji": "\ud83c\uddee\ud83c\uddf4"
+  },
+  {
+      "name": "Brunei Darussalam",
+      "alpha2": "BN",
+      "alpha3": "BRN",
+      "default_locale": "ms_BN",
+      "countryCallingCodes": [
+          "+673"
+      ],
+      "currencies": [
+          "BND"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\uddf3"
+  },
+  {
+      "name": "Bulgaria",
+      "alpha2": "BG",
+      "alpha3": "BGR",
+      "default_locale": "bg_BG",
+      "countryCallingCodes": [
+          "+359"
+      ],
+      "currencies": [
+          "BGN"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\uddec"
+  },
+  {
+      "name": "Burkina Faso",
+      "alpha2": "BF",
+      "alpha3": "BFA",
+      "default_locale": "fr_BF",
+      "countryCallingCodes": [
+          "+226"
+      ],
+      "currencies": [
+          "XOF"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\uddeb"
+  },
+  {
+      "name": "Burundi",
+      "alpha2": "BI",
+      "alpha3": "BDI",
+      "default_locale": "fr_BI",
+      "countryCallingCodes": [
+          "+257"
+      ],
+      "currencies": [
+          "BIF"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\uddee"
+  },
+  {
+      "name": "Cabo Verde",
+      "alpha2": "CV",
+      "alpha3": "CPV",
+      "default_locale": "kea_CV",
+      "countryCallingCodes": [
+          "+238"
+      ],
+      "currencies": [
+          "CVE"
+      ],
+      "emoji": "\ud83c\udde8\ud83c\uddfb"
+  },
+  {
+      "name": "Cambodia",
+      "alpha2": "KH",
+      "alpha3": "KHM",
+      "default_locale": "km_KH",
+      "countryCallingCodes": [
+          "+855"
+      ],
+      "currencies": [
+          "KHR"
+      ],
+      "emoji": "\ud83c\uddf0\ud83c\udded"
+  },
+  {
+      "name": "Cameroon",
+      "alpha2": "CM",
+      "alpha3": "CMR",
+      "default_locale": "fr_CM",
+      "countryCallingCodes": [
+          "+237"
+      ],
+      "currencies": [
+          "XAF"
+      ],
+      "emoji": "\ud83c\udde8\ud83c\uddf2"
+  },
+  {
+      "name": "Canada",
+      "alpha2": "CA",
+      "alpha3": "CAN",
+      "default_locale": "en_CA",
+      "countryCallingCodes": [
+          "+1"
+      ],
+      "currencies": [
+          "CAD"
+      ],
+      "emoji": "\ud83c\udde8\ud83c\udde6"
+  },
+  {
+      "name": "Cayman Islands",
+      "alpha2": "KY",
+      "alpha3": "CYM",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+1 345"
+      ],
+      "currencies": [
+          "KYD"
+      ],
+      "emoji": "\ud83c\uddf0\ud83c\uddfe"
+  },
+  {
+      "name": "Central African Republic",
+      "alpha2": "CF",
+      "alpha3": "CAF",
+      "default_locale": "fr_CF",
+      "countryCallingCodes": [
+          "+236"
+      ],
+      "currencies": [
+          "XAF"
+      ],
+      "emoji": "\ud83c\udde8\ud83c\uddeb"
+  },
+  {
+      "name": "Chad",
+      "alpha2": "TD",
+      "alpha3": "TCD",
+      "default_locale": "fr_TD",
+      "countryCallingCodes": [
+          "+235"
+      ],
+      "currencies": [
+          "XAF"
+      ],
+      "emoji": "\ud83c\uddf9\ud83c\udde9"
+  },
+  {
+      "name": "Chile",
+      "alpha2": "CL",
+      "alpha3": "CHL",
+      "default_locale": "es_CL",
+      "countryCallingCodes": [
+          "+56"
+      ],
+      "currencies": [
+          "CLP",
+          "CLF"
+      ],
+      "emoji": "\ud83c\udde8\ud83c\uddf1"
+  },
+  {
+      "name": "China",
+      "alpha2": "CN",
+      "alpha3": "CHN",
+      "default_locale": "zh_Hans_CN",
+      "countryCallingCodes": [
+          "+86"
+      ],
+      "currencies": [
+          "CNY"
+      ],
+      "emoji": "\ud83c\udde8\ud83c\uddf3"
+  },
+  {
+      "name": "Christmas Island",
+      "alpha2": "CX",
+      "alpha3": "CXR",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+61"
+      ],
+      "currencies": [
+          "AUD"
+      ],
+      "emoji": "\ud83c\udde8\ud83c\uddfd"
+  },
+  {
+      "name": "Colombia",
+      "alpha2": "CO",
+      "alpha3": "COL",
+      "default_locale": "es_CO",
+      "countryCallingCodes": [
+          "+57"
+      ],
+      "currencies": [
+          "COP",
+          "COU"
+      ],
+      "emoji": "\ud83c\udde8\ud83c\uddf4"
+  },
+  {
+      "name": "Comoros",
+      "alpha2": "KM",
+      "alpha3": "COM",
+      "default_locale": "fr_KM",
+      "countryCallingCodes": [
+          "+269"
+      ],
+      "currencies": [
+          "KMF"
+      ],
+      "emoji": "\ud83c\uddf0\ud83c\uddf2"
+  },
+  {
+      "name": "Cook Islands",
+      "alpha2": "CK",
+      "alpha3": "COK",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+682"
+      ],
+      "currencies": [
+          "NZD"
+      ],
+      "emoji": "\ud83c\udde8\ud83c\uddf0"
+  },
+  {
+      "name": "Costa Rica",
+      "alpha2": "CR",
+      "alpha3": "CRI",
+      "default_locale": "es_CR",
+      "countryCallingCodes": [
+          "+506"
+      ],
+      "currencies": [
+          "CRC"
+      ],
+      "emoji": "\ud83c\udde8\ud83c\uddf7"
+  },
+  {
+      "name": "Croatia",
+      "alpha2": "HR",
+      "alpha3": "HRV",
+      "default_locale": "hr_HR",
+      "countryCallingCodes": [
+          "+385"
+      ],
+      "currencies": [
+          "HRK"
+      ],
+      "emoji": "\ud83c\udded\ud83c\uddf7"
+  },
+  {
+      "name": "Cuba",
+      "alpha2": "CU",
+      "alpha3": "CUB",
+      "default_locale": "es",
+      "countryCallingCodes": [
+          "+53"
+      ],
+      "currencies": [
+          "CUP",
+          "CUC"
+      ],
+      "emoji": "\ud83c\udde8\ud83c\uddfa"
+  },
+  {
+      "name": "Cyprus",
+      "alpha2": "CY",
+      "alpha3": "CYP",
+      "default_locale": "el_CY",
+      "countryCallingCodes": [
+          "+357"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\udde8\ud83c\uddfe"
+  },
+  {
+      "name": "C\u00f4te d'Ivoire",
+      "alpha2": "CI",
+      "alpha3": "CIV",
+      "default_locale": "fr_CI",
+      "countryCallingCodes": [
+          "+225"
+      ],
+      "currencies": [
+          "XOF"
+      ],
+      "emoji": "\ud83c\udde8\ud83c\uddee"
+  },
+  {
+      "name": "Denmark",
+      "alpha2": "DK",
+      "alpha3": "DNK",
+      "default_locale": "da_DK",
+      "countryCallingCodes": [
+          "+45"
+      ],
+      "currencies": [
+          "DKK"
+      ],
+      "emoji": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+      "name": "Djibouti",
+      "alpha2": "DJ",
+      "alpha3": "DJI",
+      "default_locale": "fr_DJ",
+      "countryCallingCodes": [
+          "+253"
+      ],
+      "currencies": [
+          "DJF"
+      ],
+      "emoji": "\ud83c\udde9\ud83c\uddef"
+  },
+  {
+      "name": "Dominica",
+      "alpha2": "DM",
+      "alpha3": "DMA",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+1 767"
+      ],
+      "currencies": [
+          "XCD"
+      ],
+      "emoji": "\ud83c\udde9\ud83c\uddf2"
+  },
+  {
+      "name": "Dominican Republic",
+      "alpha2": "DO",
+      "alpha3": "DOM",
+      "default_locale": "es_DO",
+      "countryCallingCodes": [
+          "+1 809",
+          "+1 829",
+          "+1 849"
+      ],
+      "currencies": [
+          "DOP"
+      ],
+      "emoji": "\ud83c\udde9\ud83c\uddf4"
+  },
+  {
+      "name": "Ecuador",
+      "alpha2": "EC",
+      "alpha3": "ECU",
+      "default_locale": "es_EC",
+      "countryCallingCodes": [
+          "+593"
+      ],
+      "currencies": [
+          "USD"
+      ],
+      "emoji": "\ud83c\uddea\ud83c\udde8"
+  },
+  {
+      "name": "Egypt",
+      "alpha2": "EG",
+      "alpha3": "EGY",
+      "default_locale": "ar_EG",
+      "countryCallingCodes": [
+          "+20"
+      ],
+      "currencies": [
+          "EGP"
+      ],
+      "emoji": "\ud83c\uddea\ud83c\uddec"
+  },
+  {
+      "name": "El Salvador",
+      "alpha2": "SV",
+      "alpha3": "SLV",
+      "default_locale": "es_SV",
+      "countryCallingCodes": [
+          "+503"
+      ],
+      "currencies": [
+          "USD"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\uddfb"
+  },
+  {
+      "name": "Equatorial Guinea",
+      "alpha2": "GQ",
+      "alpha3": "GNQ",
+      "default_locale": "fr_GQ",
+      "countryCallingCodes": [
+          "+240"
+      ],
+      "currencies": [
+          "XAF"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\uddf6"
+  },
+  {
+      "name": "Eritrea",
+      "alpha2": "ER",
+      "alpha3": "ERI",
+      "default_locale": "ti_ER",
+      "countryCallingCodes": [
+          "+291"
+      ],
+      "currencies": [
+          "ERN"
+      ],
+      "emoji": "\ud83c\uddea\ud83c\uddf7"
+  },
+  {
+      "name": "Estonia",
+      "alpha2": "EE",
+      "alpha3": "EST",
+      "default_locale": "et_EE",
+      "countryCallingCodes": [
+          "+372"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddea\ud83c\uddea"
+  },
+  {
+      "name": "Ethiopia",
+      "alpha2": "ET",
+      "alpha3": "ETH",
+      "default_locale": "am_ET",
+      "countryCallingCodes": [
+          "+251"
+      ],
+      "currencies": [
+          "ETB"
+      ],
+      "emoji": "\ud83c\uddea\ud83c\uddf9"
+  },
+  {
+      "name": "Falkland Islands",
+      "alpha2": "FK",
+      "alpha3": "FLK",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+500"
+      ],
+      "currencies": [
+          "FKP"
+      ],
+      "emoji": "\ud83c\uddeb\ud83c\uddf0"
+  },
+  {
+      "name": "Faroe Islands",
+      "alpha2": "FO",
+      "alpha3": "FRO",
+      "default_locale": "fo_FO",
+      "countryCallingCodes": [
+          "+298"
+      ],
+      "currencies": [
+          "DKK"
+      ],
+      "emoji": "\ud83c\uddeb\ud83c\uddf4"
+  },
+  {
+      "name": "Fiji",
+      "alpha2": "FJ",
+      "alpha3": "FJI",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+679"
+      ],
+      "currencies": [
+          "FJD"
+      ],
+      "emoji": "\ud83c\uddeb\ud83c\uddef"
+  },
+  {
+      "name": "Finland",
+      "alpha2": "FI",
+      "alpha3": "FIN",
+      "default_locale": "fi_FI",
+      "countryCallingCodes": [
+          "+358"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddeb\ud83c\uddee"
+  },
+  {
+      "name": "France",
+      "alpha2": "FR",
+      "alpha3": "FRA",
+      "default_locale": "fr_FR",
+      "countryCallingCodes": [
+          "+33"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+      "name": "French Guiana",
+      "alpha2": "GF",
+      "alpha3": "GUF",
+      "default_locale": "fr",
+      "countryCallingCodes": [
+          "+594"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\uddeb"
+  },
+  {
+      "name": "French Polynesia",
+      "alpha2": "PF",
+      "alpha3": "PYF",
+      "default_locale": "fr",
+      "countryCallingCodes": [
+          "+689"
+      ],
+      "currencies": [
+          "XPF"
+      ],
+      "emoji": "\ud83c\uddf5\ud83c\uddeb"
+  },
+  {
+      "name": "Gabon",
+      "alpha2": "GA",
+      "alpha3": "GAB",
+      "default_locale": "fr_GA",
+      "countryCallingCodes": [
+          "+241"
+      ],
+      "currencies": [
+          "XAF"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\udde6"
+  },
+  {
+      "name": "Gambia",
+      "alpha2": "GM",
+      "alpha3": "GMB",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+220"
+      ],
+      "currencies": [
+          "GMD"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\uddf2"
+  },
+  {
+      "name": "Georgia",
+      "alpha2": "GE",
+      "alpha3": "GEO",
+      "default_locale": "ka_GE",
+      "countryCallingCodes": [
+          "+995"
+      ],
+      "currencies": [
+          "GEL"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\uddea"
+  },
+  {
+      "name": "Germany",
+      "alpha2": "DE",
+      "alpha3": "DEU",
+      "default_locale": "de_DE",
+      "countryCallingCodes": [
+          "+49"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\udde9\ud83c\uddea"
+  },
+  {
+      "name": "Ghana",
+      "alpha2": "GH",
+      "alpha3": "GHA",
+      "default_locale": "ak_GH",
+      "countryCallingCodes": [
+          "+233"
+      ],
+      "currencies": [
+          "GHS"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\udded"
+  },
+  {
+      "name": "Gibraltar",
+      "alpha2": "GI",
+      "alpha3": "GIB",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+350"
+      ],
+      "currencies": [
+          "GIP"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\uddee"
+  },
+  {
+      "name": "Greece",
+      "alpha2": "GR",
+      "alpha3": "GRC",
+      "default_locale": "el_GR",
+      "countryCallingCodes": [
+          "+30"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\uddf7"
+  },
+  {
+      "name": "Greenland",
+      "alpha2": "GL",
+      "alpha3": "GRL",
+      "default_locale": "kl_GL",
+      "countryCallingCodes": [
+          "+299"
+      ],
+      "currencies": [
+          "DKK"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\uddf1"
+  },
+  {
+      "name": "Grenada",
+      "alpha2": "GD",
+      "alpha3": "GRD",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+473"
+      ],
+      "currencies": [
+          "XCD"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\udde9"
+  },
+  {
+      "name": "Guadeloupe",
+      "alpha2": "GP",
+      "alpha3": "GLP",
+      "default_locale": "fr_GP",
+      "countryCallingCodes": [
+          "+590"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\uddf5"
+  },
+  {
+      "name": "Guam",
+      "alpha2": "GU",
+      "alpha3": "GUM",
+      "default_locale": "en_GU",
+      "countryCallingCodes": [
+          "+1 671"
+      ],
+      "currencies": [
+          "USD"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\uddfa"
+  },
+  {
+      "name": "Guatemala",
+      "alpha2": "GT",
+      "alpha3": "GTM",
+      "default_locale": "es_GT",
+      "countryCallingCodes": [
+          "+502"
+      ],
+      "currencies": [
+          "GTQ"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\uddf9"
+  },
+  {
+      "name": "Guernsey",
+      "alpha2": "GG",
+      "alpha3": "GGY",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+44"
+      ],
+      "currencies": [
+          "GBP"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\uddec"
+  },
+  {
+      "name": "Guinea",
+      "alpha2": "GN",
+      "alpha3": "GIN",
+      "default_locale": "fr_GN",
+      "countryCallingCodes": [
+          "+224"
+      ],
+      "currencies": [
+          "GNF"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\uddf3"
+  },
+  {
+      "name": "Guyana",
+      "alpha2": "GY",
+      "alpha3": "GUY",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+592"
+      ],
+      "currencies": [
+          "GYD"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\uddfe"
+  },
+  {
+      "name": "Haiti",
+      "alpha2": "HT",
+      "alpha3": "HTI",
+      "default_locale": "fr",
+      "countryCallingCodes": [
+          "+509"
+      ],
+      "currencies": [
+          "HTG",
+          "USD"
+      ],
+      "emoji": "\ud83c\udded\ud83c\uddf9"
+  },
+  {
+      "name": "Honduras",
+      "alpha2": "HN",
+      "alpha3": "HND",
+      "default_locale": "es_HN",
+      "countryCallingCodes": [
+          "+504"
+      ],
+      "currencies": [
+          "HNL"
+      ],
+      "emoji": "\ud83c\udded\ud83c\uddf3"
+  },
+  {
+      "name": "Hong Kong",
+      "alpha2": "HK",
+      "alpha3": "HKG",
+      "default_locale": "en_HK",
+      "countryCallingCodes": [
+          "+852"
+      ],
+      "currencies": [
+          "HKD"
+      ],
+      "emoji": "\ud83c\udded\ud83c\uddf0"
+  },
+  {
+      "name": "Hungary",
+      "alpha2": "HU",
+      "alpha3": "HUN",
+      "default_locale": "hu_HU",
+      "countryCallingCodes": [
+          "+36"
+      ],
+      "currencies": [
+          "HUF"
+      ],
+      "emoji": "\ud83c\udded\ud83c\uddfa"
+  },
+  {
+      "name": "Iceland",
+      "alpha2": "IS",
+      "alpha3": "ISL",
+      "default_locale": "is_IS",
+      "countryCallingCodes": [
+          "+354"
+      ],
+      "currencies": [
+          "ISK"
+      ],
+      "emoji": "\ud83c\uddee\ud83c\uddf8"
+  },
+  {
+      "name": "India",
+      "alpha2": "IN",
+      "alpha3": "IND",
+      "default_locale": "hi_IN",
+      "countryCallingCodes": [
+          "+91"
+      ],
+      "currencies": [
+          "INR"
+      ],
+      "emoji": "\ud83c\uddee\ud83c\uddf3"
+  },
+  {
+      "name": "Indonesia",
+      "alpha2": "ID",
+      "alpha3": "IDN",
+      "default_locale": "id_ID",
+      "countryCallingCodes": [
+          "+62"
+      ],
+      "currencies": [
+          "IDR"
+      ],
+      "emoji": "\ud83c\uddee\ud83c\udde9"
+  },
+  {
+      "name": "Iraq",
+      "alpha2": "IQ",
+      "alpha3": "IRQ",
+      "default_locale": "ar_IQ",
+      "countryCallingCodes": [
+          "+964"
+      ],
+      "currencies": [
+          "IQD"
+      ],
+      "emoji": "\ud83c\uddee\ud83c\uddf6"
+  },
+  {
+      "name": "Ireland",
+      "alpha2": "IE",
+      "alpha3": "IRL",
+      "default_locale": "en_IE",
+      "countryCallingCodes": [
+          "+353"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddee\ud83c\uddea"
+  },
+  {
+      "name": "Israel",
+      "alpha2": "IL",
+      "alpha3": "ISR",
+      "default_locale": "he_IL",
+      "countryCallingCodes": [
+          "+972"
+      ],
+      "currencies": [
+          "ILS"
+      ],
+      "emoji": "\ud83c\uddee\ud83c\uddf1"
+  },
+  {
+      "name": "Italy",
+      "alpha2": "IT",
+      "alpha3": "ITA",
+      "default_locale": "it_IT",
+      "countryCallingCodes": [
+          "+39"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddee\ud83c\uddf9"
+  },
+  {
+      "name": "Jamaica",
+      "alpha2": "JM",
+      "alpha3": "JAM",
+      "default_locale": "en_JM",
+      "countryCallingCodes": [
+          "+1 876"
+      ],
+      "currencies": [
+          "JMD"
+      ],
+      "emoji": "\ud83c\uddef\ud83c\uddf2"
+  },
+  {
+      "name": "Japan",
+      "alpha2": "JP",
+      "alpha3": "JPN",
+      "default_locale": "ja_JP",
+      "countryCallingCodes": [
+          "+81"
+      ],
+      "currencies": [
+          "JPY"
+      ],
+      "emoji": "\ud83c\uddef\ud83c\uddf5"
+  },
+  {
+      "name": "Jersey",
+      "alpha2": "JE",
+      "alpha3": "JEY",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+44"
+      ],
+      "currencies": [
+          "GBP"
+      ],
+      "emoji": "\ud83c\uddef\ud83c\uddea"
+  },
+  {
+      "name": "Jordan",
+      "alpha2": "JO",
+      "alpha3": "JOR",
+      "default_locale": "ar_JO",
+      "countryCallingCodes": [
+          "+962"
+      ],
+      "currencies": [
+          "JOD"
+      ],
+      "emoji": "\ud83c\uddef\ud83c\uddf4"
+  },
+  {
+      "name": "Kazakhstan",
+      "alpha2": "KZ",
+      "alpha3": "KAZ",
+      "default_locale": "kk_Cyrl_KZ",
+      "countryCallingCodes": [
+          "+7",
+          "+7 6",
+          "+7 7"
+      ],
+      "currencies": [
+          "KZT"
+      ],
+      "emoji": "\ud83c\uddf0\ud83c\uddff"
+  },
+  {
+      "name": "Kenya",
+      "alpha2": "KE",
+      "alpha3": "KEN",
+      "default_locale": "ebu_KE",
+      "countryCallingCodes": [
+          "+254"
+      ],
+      "currencies": [
+          "KES"
+      ],
+      "emoji": "\ud83c\uddf0\ud83c\uddea"
+  },
+  {
+      "name": "Kiribati",
+      "alpha2": "KI",
+      "alpha3": "KIR",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+686"
+      ],
+      "currencies": [
+          "AUD"
+      ],
+      "emoji": "\ud83c\uddf0\ud83c\uddee"
+  },
+  {
+      "name": "Kuwait",
+      "alpha2": "KW",
+      "alpha3": "KWT",
+      "default_locale": "ar_KW",
+      "countryCallingCodes": [
+          "+965"
+      ],
+      "currencies": [
+          "KWD"
+      ],
+      "emoji": "\ud83c\uddf0\ud83c\uddfc"
+  },
+  {
+      "name": "Kyrgyzstan",
+      "alpha2": "KG",
+      "alpha3": "KGZ",
+      "default_locale": "ky",
+      "countryCallingCodes": [
+          "+996"
+      ],
+      "currencies": [
+          "KGS"
+      ],
+      "emoji": "\ud83c\uddf0\ud83c\uddec"
+  },
+  {
+      "name": "Lao People's Democratic Republic",
+      "alpha2": "LA",
+      "alpha3": "LAO",
+      "default_locale": "lo",
+      "countryCallingCodes": [
+          "+856"
+      ],
+      "currencies": [
+          "LAK"
+      ],
+      "emoji": "\ud83c\uddf1\ud83c\udde6"
+  },
+  {
+      "name": "Latvia",
+      "alpha2": "LV",
+      "alpha3": "LVA",
+      "default_locale": "lv_LV",
+      "countryCallingCodes": [
+          "+371"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddf1\ud83c\uddfb"
+  },
+  {
+      "name": "Lebanon",
+      "alpha2": "LB",
+      "alpha3": "LBN",
+      "default_locale": "ar_LB",
+      "countryCallingCodes": [
+          "+961"
+      ],
+      "currencies": [
+          "LBP"
+      ],
+      "emoji": "\ud83c\uddf1\ud83c\udde7"
+  },
+  {
+      "name": "Lesotho",
+      "alpha2": "LS",
+      "alpha3": "LSO",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+266"
+      ],
+      "currencies": [
+          "LSL",
+          "ZAR"
+      ],
+      "emoji": "\ud83c\uddf1\ud83c\uddf8"
+  },
+  {
+      "name": "Liberia",
+      "alpha2": "LR",
+      "alpha3": "LBR",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+231"
+      ],
+      "currencies": [
+          "LRD"
+      ],
+      "emoji": "\ud83c\uddf1\ud83c\uddf7"
+  },
+  {
+      "name": "Libya",
+      "alpha2": "LY",
+      "alpha3": "LBY",
+      "default_locale": "ar_LY",
+      "countryCallingCodes": [
+          "+218"
+      ],
+      "currencies": [
+          "LYD"
+      ],
+      "emoji": "\ud83c\uddf1\ud83c\uddfe"
+  },
+  {
+      "name": "Liechtenstein",
+      "alpha2": "LI",
+      "alpha3": "LIE",
+      "default_locale": "de_LI",
+      "countryCallingCodes": [
+          "+423"
+      ],
+      "currencies": [
+          "CHF"
+      ],
+      "emoji": "\ud83c\uddf1\ud83c\uddee"
+  },
+  {
+      "name": "Lithuania",
+      "alpha2": "LT",
+      "alpha3": "LTU",
+      "default_locale": "lt_LT",
+      "countryCallingCodes": [
+          "+370"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddf1\ud83c\uddf9"
+  },
+  {
+      "name": "Luxembourg",
+      "alpha2": "LU",
+      "alpha3": "LUX",
+      "default_locale": "fr_LU",
+      "countryCallingCodes": [
+          "+352"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddf1\ud83c\uddfa"
+  },
+  {
+      "name": "Macao",
+      "alpha2": "MO",
+      "alpha3": "MAC",
+      "default_locale": "zh_Hans_MO",
+      "countryCallingCodes": [
+          "+853"
+      ],
+      "currencies": [
+          "MOP"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddf4"
+  },
+  {
+      "name": "Madagascar",
+      "alpha2": "MG",
+      "alpha3": "MDG",
+      "default_locale": "fr_MG",
+      "countryCallingCodes": [
+          "+261"
+      ],
+      "currencies": [
+          "MGA"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddec"
+  },
+  {
+      "name": "Malawi",
+      "alpha2": "MW",
+      "alpha3": "MWI",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+265"
+      ],
+      "currencies": [
+          "MWK"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddfc"
+  },
+  {
+      "name": "Malaysia",
+      "alpha2": "MY",
+      "alpha3": "MYS",
+      "default_locale": "ms_MY",
+      "countryCallingCodes": [
+          "+60"
+      ],
+      "currencies": [
+          "MYR"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddfe"
+  },
+  {
+      "name": "Maldives",
+      "alpha2": "MV",
+      "alpha3": "MDV",
+      "default_locale": "dv",
+      "countryCallingCodes": [
+          "+960"
+      ],
+      "currencies": [
+          "MVR"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddfb"
+  },
+  {
+      "name": "Mali",
+      "alpha2": "ML",
+      "alpha3": "MLI",
+      "default_locale": "fr_ML",
+      "countryCallingCodes": [
+          "+223"
+      ],
+      "currencies": [
+          "XOF"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddf1"
+  },
+  {
+      "name": "Malta",
+      "alpha2": "MT",
+      "alpha3": "MLT",
+      "default_locale": "en_MT",
+      "countryCallingCodes": [
+          "+356"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddf9"
+  },
+  {
+      "name": "Marshall Islands",
+      "alpha2": "MH",
+      "alpha3": "MHL",
+      "default_locale": "en_MH",
+      "countryCallingCodes": [
+          "+692"
+      ],
+      "currencies": [
+          "USD"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\udded"
+  },
+  {
+      "name": "Martinique",
+      "alpha2": "MQ",
+      "alpha3": "MTQ",
+      "default_locale": "fr_MQ",
+      "countryCallingCodes": [
+          "+596"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddf6"
+  },
+  {
+      "name": "Mauritania",
+      "alpha2": "MR",
+      "alpha3": "MRT",
+      "default_locale": "ar",
+      "countryCallingCodes": [
+          "+222"
+      ],
+      "currencies": [
+          "MRO"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddf7"
+  },
+  {
+      "name": "Mauritius",
+      "alpha2": "MU",
+      "alpha3": "MUS",
+      "default_locale": "en_MU",
+      "countryCallingCodes": [
+          "+230"
+      ],
+      "currencies": [
+          "MUR"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddfa"
+  },
+  {
+      "name": "Mayotte",
+      "alpha2": "YT",
+      "alpha3": "MYT",
+      "default_locale": "fr",
+      "countryCallingCodes": [
+          "+262"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddfe\ud83c\uddf9"
+  },
+  {
+      "name": "Mexico",
+      "alpha2": "MX",
+      "alpha3": "MEX",
+      "default_locale": "es_MX",
+      "countryCallingCodes": [
+          "+52"
+      ],
+      "currencies": [
+          "MXN",
+          "MXV"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddfd"
+  },
+  {
+      "name": "Moldova",
+      "alpha2": "MD",
+      "alpha3": "MDA",
+      "default_locale": "ro_MD",
+      "countryCallingCodes": [
+          "+373"
+      ],
+      "currencies": [
+          "MDL"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\udde9"
+  },
+  {
+      "name": "Monaco",
+      "alpha2": "MC",
+      "alpha3": "MCO",
+      "default_locale": "fr_MC",
+      "countryCallingCodes": [
+          "+377"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\udde8"
+  },
+  {
+      "name": "Mongolia",
+      "alpha2": "MN",
+      "alpha3": "MNG",
+      "default_locale": "mn",
+      "countryCallingCodes": [
+          "+976"
+      ],
+      "currencies": [
+          "MNT"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddf3"
+  },
+  {
+      "name": "Montenegro",
+      "alpha2": "ME",
+      "alpha3": "MNE",
+      "default_locale": "sr_Cyrl_ME",
+      "countryCallingCodes": [
+          "+382"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddea"
+  },
+  {
+      "name": "Montserrat",
+      "alpha2": "MS",
+      "alpha3": "MSR",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+1 664"
+      ],
+      "currencies": [
+          "XCD"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddf8"
+  },
+  {
+      "name": "Morocco",
+      "alpha2": "MA",
+      "alpha3": "MAR",
+      "default_locale": "ar_MA",
+      "countryCallingCodes": [
+          "+212"
+      ],
+      "currencies": [
+          "MAD"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\udde6"
+  },
+  {
+      "name": "Mozambique",
+      "alpha2": "MZ",
+      "alpha3": "MOZ",
+      "default_locale": "pt_MZ",
+      "countryCallingCodes": [
+          "+258"
+      ],
+      "currencies": [
+          "MZN"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddff"
+  },
+  {
+      "name": "Myanmar",
+      "alpha2": "MM",
+      "alpha3": "MMR",
+      "default_locale": "my_MM",
+      "countryCallingCodes": [
+          "+95"
+      ],
+      "currencies": [
+          "MMK"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddf2"
+  },
+  {
+      "name": "Namibia",
+      "alpha2": "NA",
+      "alpha3": "NAM",
+      "default_locale": "en_NA",
+      "countryCallingCodes": [
+          "+264"
+      ],
+      "currencies": [
+          "NAD",
+          "ZAR"
+      ],
+      "emoji": "\ud83c\uddf3\ud83c\udde6"
+  },
+  {
+      "name": "Nauru",
+      "alpha2": "NR",
+      "alpha3": "NRU",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+674"
+      ],
+      "currencies": [
+          "AUD"
+      ],
+      "emoji": "\ud83c\uddf3\ud83c\uddf7"
+  },
+  {
+      "name": "Nepal",
+      "alpha2": "NP",
+      "alpha3": "NPL",
+      "default_locale": "ne_NP",
+      "countryCallingCodes": [
+          "+977"
+      ],
+      "currencies": [
+          "NPR"
+      ],
+      "emoji": "\ud83c\uddf3\ud83c\uddf5"
+  },
+  {
+      "name": "Netherlands",
+      "alpha2": "NL",
+      "alpha3": "NLD",
+      "default_locale": "nl_NL",
+      "countryCallingCodes": [
+          "+31"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddf3\ud83c\uddf1"
+  },
+  {
+      "name": "New Caledonia",
+      "alpha2": "NC",
+      "alpha3": "NCL",
+      "default_locale": "fr",
+      "countryCallingCodes": [
+          "+687"
+      ],
+      "currencies": [
+          "XPF"
+      ],
+      "emoji": "\ud83c\uddf3\ud83c\udde8"
+  },
+  {
+      "name": "New Zealand",
+      "alpha2": "NZ",
+      "alpha3": "NZL",
+      "default_locale": "en_NZ",
+      "countryCallingCodes": [
+          "+64"
+      ],
+      "currencies": [
+          "NZD"
+      ],
+      "emoji": "\ud83c\uddf3\ud83c\uddff"
+  },
+  {
+      "name": "Nicaragua",
+      "alpha2": "NI",
+      "alpha3": "NIC",
+      "default_locale": "es_NI",
+      "countryCallingCodes": [
+          "+505"
+      ],
+      "currencies": [
+          "NIO"
+      ],
+      "emoji": "\ud83c\uddf3\ud83c\uddee"
+  },
+  {
+      "name": "Niger",
+      "alpha2": "NE",
+      "alpha3": "NER",
+      "default_locale": "fr_NE",
+      "countryCallingCodes": [
+          "+227"
+      ],
+      "currencies": [
+          "XOF"
+      ],
+      "emoji": "\ud83c\uddf3\ud83c\uddea"
+  },
+  {
+      "name": "Nigeria",
+      "alpha2": "NG",
+      "alpha3": "NGA",
+      "default_locale": "ha_Latn_NG",
+      "countryCallingCodes": [
+          "+234"
+      ],
+      "currencies": [
+          "NGN"
+      ],
+      "emoji": "\ud83c\uddf3\ud83c\uddec"
+  },
+  {
+      "name": "Niue",
+      "alpha2": "NU",
+      "alpha3": "NIU",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+683"
+      ],
+      "currencies": [
+          "NZD"
+      ],
+      "emoji": "\ud83c\uddf3\ud83c\uddfa"
+  },
+  {
+      "name": "Norfolk Island",
+      "alpha2": "NF",
+      "alpha3": "NFK",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+672"
+      ],
+      "currencies": [
+          "AUD"
+      ],
+      "emoji": "\ud83c\uddf3\ud83c\uddeb"
+  },
+  {
+      "name": "Northern Mariana Islands",
+      "alpha2": "MP",
+      "alpha3": "MNP",
+      "default_locale": "en_MP",
+      "countryCallingCodes": [
+          "+1 670"
+      ],
+      "currencies": [
+          "USD"
+      ],
+      "emoji": "\ud83c\uddf2\ud83c\uddf5"
+  },
+  {
+      "name": "Norway",
+      "alpha2": "NO",
+      "alpha3": "NOR",
+      "default_locale": "nb_NO",
+      "countryCallingCodes": [
+          "+47"
+      ],
+      "currencies": [
+          "NOK"
+      ],
+      "emoji": "\ud83c\uddf3\ud83c\uddf4"
+  },
+  {
+      "name": "Oman",
+      "alpha2": "OM",
+      "alpha3": "OMN",
+      "default_locale": "ar_OM",
+      "countryCallingCodes": [
+          "+968"
+      ],
+      "currencies": [
+          "OMR"
+      ],
+      "emoji": "\ud83c\uddf4\ud83c\uddf2"
+  },
+  {
+      "name": "Pakistan",
+      "alpha2": "PK",
+      "alpha3": "PAK",
+      "default_locale": "en_PK",
+      "countryCallingCodes": [
+          "+92"
+      ],
+      "currencies": [
+          "PKR"
+      ],
+      "emoji": "\ud83c\uddf5\ud83c\uddf0"
+  },
+  {
+      "name": "Palau",
+      "alpha2": "PW",
+      "alpha3": "PLW",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+680"
+      ],
+      "currencies": [
+          "USD"
+      ],
+      "emoji": "\ud83c\uddf5\ud83c\uddfc"
+  },
+  {
+      "name": "Panama",
+      "alpha2": "PA",
+      "alpha3": "PAN",
+      "default_locale": "es_PA",
+      "countryCallingCodes": [
+          "+507"
+      ],
+      "currencies": [
+          "PAB",
+          "USD"
+      ],
+      "emoji": "\ud83c\uddf5\ud83c\udde6"
+  },
+  {
+      "name": "Papua New Guinea",
+      "alpha2": "PG",
+      "alpha3": "PNG",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+675"
+      ],
+      "currencies": [
+          "PGK"
+      ],
+      "emoji": "\ud83c\uddf5\ud83c\uddec"
+  },
+  {
+      "name": "Paraguay",
+      "alpha2": "PY",
+      "alpha3": "PRY",
+      "default_locale": "es_PY",
+      "countryCallingCodes": [
+          "+595"
+      ],
+      "currencies": [
+          "PYG"
+      ],
+      "emoji": "\ud83c\uddf5\ud83c\uddfe"
+  },
+  {
+      "name": "Peru",
+      "alpha2": "PE",
+      "alpha3": "PER",
+      "default_locale": "es_PE",
+      "countryCallingCodes": [
+          "+51"
+      ],
+      "currencies": [
+          "PEN"
+      ],
+      "emoji": "\ud83c\uddf5\ud83c\uddea"
+  },
+  {
+      "name": "Philippines",
+      "alpha2": "PH",
+      "alpha3": "PHL",
+      "default_locale": "en_PH",
+      "countryCallingCodes": [
+          "+63"
+      ],
+      "currencies": [
+          "PHP"
+      ],
+      "emoji": "\ud83c\uddf5\ud83c\udded"
+  },
+  {
+      "name": "Pitcairn",
+      "alpha2": "PN",
+      "alpha3": "PCN",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+872"
+      ],
+      "currencies": [
+          "NZD"
+      ],
+      "emoji": "\ud83c\uddf5\ud83c\uddf3"
+  },
+  {
+      "name": "Poland",
+      "alpha2": "PL",
+      "alpha3": "POL",
+      "default_locale": "pl_PL",
+      "countryCallingCodes": [
+          "+48"
+      ],
+      "currencies": [
+          "PLN"
+      ],
+      "emoji": "\ud83c\uddf5\ud83c\uddf1"
+  },
+  {
+      "name": "Portugal",
+      "alpha2": "PT",
+      "alpha3": "PRT",
+      "default_locale": "pt_PT",
+      "countryCallingCodes": [
+          "+351"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddf5\ud83c\uddf9"
+  },
+  {
+      "name": "Puerto Rico",
+      "alpha2": "PR",
+      "alpha3": "PRI",
+      "default_locale": "es_PR",
+      "countryCallingCodes": [
+          "+1 787",
+          "+1 939"
+      ],
+      "currencies": [
+          "USD"
+      ],
+      "emoji": "\ud83c\uddf5\ud83c\uddf7"
+  },
+  {
+      "name": "Qatar",
+      "alpha2": "QA",
+      "alpha3": "QAT",
+      "default_locale": "ar_QA",
+      "countryCallingCodes": [
+          "+974"
+      ],
+      "currencies": [
+          "QAR"
+      ],
+      "emoji": "\ud83c\uddf6\ud83c\udde6"
+  },
+  {
+      "name": "Romania",
+      "alpha2": "RO",
+      "alpha3": "ROU",
+      "default_locale": "ro_RO",
+      "countryCallingCodes": [
+          "+40"
+      ],
+      "currencies": [
+          "RON"
+      ],
+      "emoji": "\ud83c\uddf7\ud83c\uddf4"
+  },
+  {
+      "name": "Russian Federation",
+      "alpha2": "RU",
+      "alpha3": "RUS",
+      "default_locale": "ru_RU",
+      "countryCallingCodes": [
+          "+7",
+          "+7 3",
+          "+7 4",
+          "+7 8"
+      ],
+      "currencies": [
+          "RUB"
+      ],
+      "emoji": "\ud83c\uddf7\ud83c\uddfa"
+  },
+  {
+      "name": "Rwanda",
+      "alpha2": "RW",
+      "alpha3": "RWA",
+      "default_locale": "fr_RW",
+      "countryCallingCodes": [
+          "+250"
+      ],
+      "currencies": [
+          "RWF"
+      ],
+      "emoji": "\ud83c\uddf7\ud83c\uddfc"
+  },
+  {
+      "name": "Saint Barth\u00e9lemy",
+      "alpha2": "BL",
+      "alpha3": "BLM",
+      "default_locale": "fr_BL",
+      "countryCallingCodes": [
+          "+590"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\udde7\ud83c\uddf1"
+  },
+  {
+      "name": "Saint Lucia",
+      "alpha2": "LC",
+      "alpha3": "LCA",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+1 758"
+      ],
+      "currencies": [
+          "XCD"
+      ],
+      "emoji": "\ud83c\uddf1\ud83c\udde8"
+  },
+  {
+      "name": "Samoa",
+      "alpha2": "WS",
+      "alpha3": "WSM",
+      "default_locale": "sm",
+      "countryCallingCodes": [
+          "+685"
+      ],
+      "currencies": [
+          "WST"
+      ],
+      "emoji": "\ud83c\uddfc\ud83c\uddf8"
+  },
+  {
+      "name": "San Marino",
+      "alpha2": "SM",
+      "alpha3": "SMR",
+      "default_locale": "it",
+      "countryCallingCodes": [
+          "+378"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\uddf2"
+  },
+  {
+      "name": "Sao Tome and Principe",
+      "alpha2": "ST",
+      "alpha3": "STP",
+      "default_locale": "pt",
+      "countryCallingCodes": [
+          "+239"
+      ],
+      "currencies": [
+          "STD"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\uddf9"
+  },
+  {
+      "name": "Saudi Arabia",
+      "alpha2": "SA",
+      "alpha3": "SAU",
+      "default_locale": "ar_SA",
+      "countryCallingCodes": [
+          "+966"
+      ],
+      "currencies": [
+          "SAR"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\udde6"
+  },
+  {
+      "name": "Senegal",
+      "alpha2": "SN",
+      "alpha3": "SEN",
+      "default_locale": "fr_SN",
+      "countryCallingCodes": [
+          "+221"
+      ],
+      "currencies": [
+          "XOF"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\uddf3"
+  },
+  {
+      "name": "Serbia",
+      "alpha2": "RS",
+      "alpha3": "SRB",
+      "default_locale": "sr_Cyrl_RS",
+      "countryCallingCodes": [
+          "+381"
+      ],
+      "currencies": [
+          "RSD"
+      ],
+      "emoji": "\ud83c\uddf7\ud83c\uddf8"
+  },
+  {
+      "name": "Seychelles",
+      "alpha2": "SC",
+      "alpha3": "SYC",
+      "default_locale": "fr",
+      "countryCallingCodes": [
+          "+248"
+      ],
+      "currencies": [
+          "SCR"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\udde8"
+  },
+  {
+      "name": "Sierra Leone",
+      "alpha2": "SL",
+      "alpha3": "SLE",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+232"
+      ],
+      "currencies": [
+          "SLL"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\uddf1"
+  },
+  {
+      "name": "Singapore",
+      "alpha2": "SG",
+      "alpha3": "SGP",
+      "default_locale": "en_SG",
+      "countryCallingCodes": [
+          "+65"
+      ],
+      "currencies": [
+          "SGD"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+      "name": "Slovakia",
+      "alpha2": "SK",
+      "alpha3": "SVK",
+      "default_locale": "sk_SK",
+      "countryCallingCodes": [
+          "+421"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\uddf0"
+  },
+  {
+      "name": "Slovenia",
+      "alpha2": "SI",
+      "alpha3": "SVN",
+      "default_locale": "sl_SI",
+      "countryCallingCodes": [
+          "+386"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\uddee"
+  },
+  {
+      "name": "Solomon Islands",
+      "alpha2": "SB",
+      "alpha3": "SLB",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+677"
+      ],
+      "currencies": [
+          "SBD"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\udde7"
+  },
+  {
+      "name": "Somalia",
+      "alpha2": "SO",
+      "alpha3": "SOM",
+      "default_locale": "so_SO",
+      "countryCallingCodes": [
+          "+252"
+      ],
+      "currencies": [
+          "SOS"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\uddf4"
+  },
+  {
+      "name": "South Africa",
+      "alpha2": "ZA",
+      "alpha3": "ZAF",
+      "default_locale": "af_ZA",
+      "countryCallingCodes": [
+          "+27"
+      ],
+      "currencies": [
+          "ZAR"
+      ],
+      "emoji": "\ud83c\uddff\ud83c\udde6"
+  },
+  {
+      "name": "South Sudan",
+      "alpha2": "SS",
+      "alpha3": "SSD",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+211"
+      ],
+      "currencies": [
+          "SSP"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\uddf8"
+  },
+  {
+      "name": "Spain",
+      "alpha2": "ES",
+      "alpha3": "ESP",
+      "default_locale": "es_ES",
+      "countryCallingCodes": [
+          "+34"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddea\ud83c\uddf8"
+  },
+  {
+      "name": "Sri Lanka",
+      "alpha2": "LK",
+      "alpha3": "LKA",
+      "default_locale": "si_LK",
+      "countryCallingCodes": [
+          "+94"
+      ],
+      "currencies": [
+          "LKR"
+      ],
+      "emoji": "\ud83c\uddf1\ud83c\uddf0"
+  },
+  {
+      "name": "Sudan",
+      "alpha2": "SD",
+      "alpha3": "SDN",
+      "default_locale": "ar_SD",
+      "countryCallingCodes": [
+          "+249"
+      ],
+      "currencies": [
+          "SDG"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\udde9"
+  },
+  {
+      "name": "Suriname",
+      "alpha2": "SR",
+      "alpha3": "SUR",
+      "default_locale": "nl",
+      "countryCallingCodes": [
+          "+597"
+      ],
+      "currencies": [
+          "SRD"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\uddf7"
+  },
+  {
+      "name": "Sweden",
+      "alpha2": "SE",
+      "alpha3": "SWE",
+      "default_locale": "sv_SE",
+      "countryCallingCodes": [
+          "+46"
+      ],
+      "currencies": [
+          "SEK"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\uddea"
+  },
+  {
+      "name": "Switzerland",
+      "alpha2": "CH",
+      "alpha3": "CHE",
+      "default_locale": "fr_CH",
+      "countryCallingCodes": [
+          "+41"
+      ],
+      "currencies": [
+          "CHF",
+          "CHE",
+          "CHW"
+      ],
+      "emoji": "\ud83c\udde8\ud83c\udded"
+  },
+  {
+      "name": "Syrian Arab Republic",
+      "alpha2": "SY",
+      "alpha3": "SYR",
+      "default_locale": "ar_SY",
+      "countryCallingCodes": [
+          "+963"
+      ],
+      "currencies": [
+          "SYP"
+      ],
+      "emoji": "\ud83c\uddf8\ud83c\uddfe"
+  },
+  {
+      "name": "Taiwan",
+      "alpha2": "TW",
+      "alpha3": "TWN",
+      "default_locale": "zh_Hant_TW",
+      "countryCallingCodes": [
+          "+886"
+      ],
+      "currencies": [
+          "TWD"
+      ],
+      "emoji": "\ud83c\uddf9\ud83c\uddfc"
+  },
+  {
+      "name": "Tajikistan",
+      "alpha2": "TJ",
+      "alpha3": "TJK",
+      "default_locale": "tg",
+      "countryCallingCodes": [
+          "+992"
+      ],
+      "currencies": [
+          "TJS"
+      ],
+      "emoji": "\ud83c\uddf9\ud83c\uddef"
+  },
+  {
+      "name": "Thailand",
+      "alpha2": "TH",
+      "alpha3": "THA",
+      "default_locale": "th_TH",
+      "countryCallingCodes": [
+          "+66"
+      ],
+      "currencies": [
+          "THB"
+      ],
+      "emoji": "\ud83c\uddf9\ud83c\udded"
+  },
+  {
+      "name": "Togo",
+      "alpha2": "TG",
+      "alpha3": "TGO",
+      "default_locale": "fr_TG",
+      "countryCallingCodes": [
+          "+228"
+      ],
+      "currencies": [
+          "XOF"
+      ],
+      "emoji": "\ud83c\uddf9\ud83c\uddec"
+  },
+  {
+      "name": "Tokelau",
+      "alpha2": "TK",
+      "alpha3": "TKL",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+690"
+      ],
+      "currencies": [
+          "NZD"
+      ],
+      "emoji": "\ud83c\uddf9\ud83c\uddf0"
+  },
+  {
+      "name": "Tonga",
+      "alpha2": "TO",
+      "alpha3": "TON",
+      "default_locale": "to_TO",
+      "countryCallingCodes": [
+          "+676"
+      ],
+      "currencies": [
+          "TOP"
+      ],
+      "emoji": "\ud83c\uddf9\ud83c\uddf4"
+  },
+  {
+      "name": "Tunisia",
+      "alpha2": "TN",
+      "alpha3": "TUN",
+      "default_locale": "ar_TN",
+      "countryCallingCodes": [
+          "+216"
+      ],
+      "currencies": [
+          "TND"
+      ],
+      "emoji": "\ud83c\uddf9\ud83c\uddf3"
+  },
+  {
+      "name": "Turkey",
+      "alpha2": "TR",
+      "alpha3": "TUR",
+      "default_locale": "tr_TR",
+      "countryCallingCodes": [
+          "+90"
+      ],
+      "currencies": [
+          "TRY"
+      ],
+      "emoji": "\ud83c\uddf9\ud83c\uddf7"
+  },
+  {
+      "name": "Turkmenistan",
+      "alpha2": "TM",
+      "alpha3": "TKM",
+      "default_locale": "tk",
+      "countryCallingCodes": [
+          "+993"
+      ],
+      "currencies": [
+          "TMT"
+      ],
+      "emoji": "\ud83c\uddf9\ud83c\uddf2"
+  },
+  {
+      "name": "Tuvalu",
+      "alpha2": "TV",
+      "alpha3": "TUV",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+688"
+      ],
+      "currencies": [
+          "AUD"
+      ],
+      "emoji": "\ud83c\uddf9\ud83c\uddfb"
+  },
+  {
+      "name": "Uganda",
+      "alpha2": "UG",
+      "alpha3": "UGA",
+      "default_locale": "cgg_UG",
+      "countryCallingCodes": [
+          "+256"
+      ],
+      "currencies": [
+          "UGX"
+      ],
+      "emoji": "\ud83c\uddfa\ud83c\uddec"
+  },
+  {
+      "name": "Ukraine",
+      "alpha2": "UA",
+      "alpha3": "UKR",
+      "default_locale": "uk_UA",
+      "countryCallingCodes": [
+          "+380"
+      ],
+      "currencies": [
+          "UAH"
+      ],
+      "emoji": "\ud83c\uddfa\ud83c\udde6"
+  },
+  {
+      "name": "United Arab Emirates",
+      "alpha2": "AE",
+      "alpha3": "ARE",
+      "default_locale": "ar_AE",
+      "countryCallingCodes": [
+          "+971"
+      ],
+      "currencies": [
+          "AED"
+      ],
+      "emoji": "\ud83c\udde6\ud83c\uddea"
+  },
+  {
+      "name": "United Kingdom",
+      "alpha2": "GB",
+      "alpha3": "GBR",
+      "default_locale": "en_GB",
+      "countryCallingCodes": [
+          "+44"
+      ],
+      "currencies": [
+          "GBP"
+      ],
+      "emoji": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+      "name": "United States Minor Outlying Islands",
+      "alpha2": "UM",
+      "alpha3": "UMI",
+      "default_locale": "en_UM",
+      "countryCallingCodes": [
+          "+1"
+      ],
+      "currencies": [
+          "USD"
+      ],
+      "emoji": "\ud83c\uddfa\ud83c\uddf2"
+  },
+  {
+      "name": "United States",
+      "alpha2": "US",
+      "alpha3": "USA",
+      "default_locale": "en_US",
+      "countryCallingCodes": [
+          "+1"
+      ],
+      "currencies": [
+          "USD"
+      ],
+      "emoji": "\ud83c\uddfa\ud83c\uddf8"
+  },
+  {
+      "name": "Uruguay",
+      "alpha2": "UY",
+      "alpha3": "URY",
+      "default_locale": "es_UY",
+      "countryCallingCodes": [
+          "+598"
+      ],
+      "currencies": [
+          "UYU",
+          "UYI"
+      ],
+      "emoji": "\ud83c\uddfa\ud83c\uddfe"
+  },
+  {
+      "name": "Uzbekistan",
+      "alpha2": "UZ",
+      "alpha3": "UZB",
+      "default_locale": "uz_Cyrl_UZ",
+      "countryCallingCodes": [
+          "+998"
+      ],
+      "currencies": [
+          "UZS"
+      ],
+      "emoji": "\ud83c\uddfa\ud83c\uddff"
+  },
+  {
+      "name": "Vanuatu",
+      "alpha2": "VU",
+      "alpha3": "VUT",
+      "default_locale": "bi",
+      "countryCallingCodes": [
+          "+678"
+      ],
+      "currencies": [
+          "VUV"
+      ],
+      "emoji": "\ud83c\uddfb\ud83c\uddfa"
+  },
+  {
+      "name": "Viet Nam",
+      "alpha2": "VN",
+      "alpha3": "VNM",
+      "default_locale": "vi_VN",
+      "countryCallingCodes": [
+          "+84"
+      ],
+      "currencies": [
+          "VND"
+      ],
+      "emoji": "\ud83c\uddfb\ud83c\uddf3"
+  },
+  {
+      "name": "Virgin Islands (British)",
+      "alpha2": "VG",
+      "alpha3": "VGB",
+      "default_locale": "en",
+      "countryCallingCodes": [
+          "+1 284"
+      ],
+      "currencies": [
+          "USD"
+      ],
+      "emoji": "\ud83c\uddfb\ud83c\uddec"
+  },
+  {
+      "name": "Western Sahara",
+      "alpha2": "EH",
+      "alpha3": "ESH",
+      "default_locale": "es",
+      "countryCallingCodes": [
+          "+212"
+      ],
+      "currencies": [
+          "MAD"
+      ],
+      "emoji": "\ud83c\uddea\ud83c\udded"
+  },
+  {
+      "name": "Yemen",
+      "alpha2": "YE",
+      "alpha3": "YEM",
+      "default_locale": "ar_YE",
+      "countryCallingCodes": [
+          "+967"
+      ],
+      "currencies": [
+          "YER"
+      ],
+      "emoji": "\ud83c\uddfe\ud83c\uddea"
+  },
+  {
+      "name": "Zambia",
+      "alpha2": "ZM",
+      "alpha3": "ZMB",
+      "default_locale": "bem_ZM",
+      "countryCallingCodes": [
+          "+260"
+      ],
+      "currencies": [
+          "ZMW"
+      ],
+      "emoji": "\ud83c\uddff\ud83c\uddf2"
+  },
+  {
+      "name": "Zimbabwe",
+      "alpha2": "ZW",
+      "alpha3": "ZWE",
+      "default_locale": "en_ZW",
+      "countryCallingCodes": [
+          "+263"
+      ],
+      "currencies": [
+          "USD",
+          "ZAR",
+          "BWP",
+          "GBP",
+          "EUR"
+      ],
+      "emoji": "\ud83c\uddff\ud83c\uddfc"
+  },
+  {
+      "name": "\u00c5land Islands",
+      "alpha2": "AX",
+      "alpha3": "ALA",
+      "default_locale": "sv",
+      "countryCallingCodes": [
+          "+358"
+      ],
+      "currencies": [
+          "EUR"
+      ],
+      "emoji": "\ud83c\udde6\ud83c\uddfd"
+  }
+]

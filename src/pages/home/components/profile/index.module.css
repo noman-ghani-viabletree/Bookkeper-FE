@@ -1,0 +1,151 @@
+.editDrawerDialogTitle {
+  font-weight: 700;
+  color: #393939;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.closeIcon {
+  margin: 0px 10px 3px 0px;
+  padding: 0px;
+}
+
+.profileCardContainer {
+  padding: 18px;
+  box-shadow: 0px 4px 14px rgba(104, 104, 104, 0.13);
+  border-radius: 8px;
+  height: 141px;
+  display: flex;
+  width: 100%;
+}
+
+.profileCardPictureContainer {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  margin-right: 26px;
+  position: relative;
+}
+.profileCardImage {
+  height: 102px;
+  width: 102px;
+  border-radius: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profileCardImage img {
+  border-radius: 90px;
+  object-fit: contain;
+  height: 102px;
+  width: 102px;
+}
+
+.profileCardPictureContainer input {
+  display: none;
+}
+
+.profileIcon {
+  position: absolute;
+  bottom: 3px;
+  right: 3px;
+  background: #1bb55c;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  border: 2px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+}
+
+.profileIcon :hover {
+  cursor: pointer;
+}
+
+.profileIco {
+  max-height: 15px;
+}
+
+.detailContainer {
+  display: flex;
+  flex-direction: column;
+  margin-top: 16px;
+}
+
+.detailWork {
+  font-weight: 700;
+  margin-bottom: 21px;
+  font-size: 14px;
+  color: #003a63;
+}
+
+.detailName {
+  font-weight: 500;
+  font-size: 14px;
+  color: #636363;
+}
+
+.container {
+  flex: 1;
+  position: relative;
+  height: 100%;
+}
+
+.containerProfile {
+  display: flex;
+  position: absolute;
+  top: 39px;
+  padding: 0px 24px;
+  z-index: 10;
+  width: 100%;
+}
+
+.listContainer {
+  border-radius: 10px 10px 0px 0px;
+  position: absolute;
+  bottom: 0;
+  top: 70px;
+  padding: 150px 0px 0px;
+  width: 100%;
+}
+
+.listText {
+  font-weight: 700;
+  font-size: 14px;
+  color: #636363;
+}
+
+.uploadBtn {
+  height: 50px;
+  margin: 10px auto;
+  padding: 10px 36px;
+  max-width: 360px;
+}
+
+.uploadBtnDialog {
+  padding: 24px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.uploadBtn p {
+  margin: 0px 10px;
+}
+
+.logout {
+  margin-top: 40px;
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+}
+
+.logout button {
+  font-weight: 700;
+  color: #003a63;
+}
